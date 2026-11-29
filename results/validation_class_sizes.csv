@@ -1,0 +1,11 @@
+class,large,medium,small
+pedestrian,23,1075,7746
+people,5,489,4631
+bicycle,3,231,1053
+car,779,6383,6902
+van,115,924,936
+truck,87,374,289
+tricycle,12,413,620
+awning-tricycle,5,222,305
+bus,32,103,116
+motor,7,902,3977
